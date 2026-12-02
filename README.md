@@ -73,7 +73,7 @@ DaruGoroではボタン割り当てができ、DualSenseコントローラをUSB
 - **レイヤー切り替え** — レイヤー切り替えボタン(デフォルト:L2)を押している間のボタン割り当てできるため、割り当てを拡張できます。
 
 <p align="center">
-  <img src="images/feature-layer.gif" alt="メインウインドウ。「通常」と「L1 を押している間」を切り替えると、L1 の札とボタンの割り当てが入れ替わる。">
+  <img src="images/feature-layer.gif" alt="メインウインドウ。「通常」と「レイヤー切り替えのボタンを押している間」を切り替えると、レイヤー切り替えのボタンの札とボタンの割り当てが入れ替わる。">
 </p>
 
 - **操作ヘルプ** — ヘルプボタン(デフォルト:CREATE)で全ての割り当てをコントローラーの絵の周りに表示します。
@@ -139,7 +139,7 @@ You can assign actions to the buttons. Connect a DualSense controller over USB-C
 
 ### Features
 
-- **Jump to on-screen controls** — Tilt the left stick all the way and the cursor jumps to the button or list row in that direction. It works with plug-in knobs, EQ graph points, the browser lists and menus in Logic Pro, and in other apps such as Finder and Chrome. Tilt it gently and the cursor moves freely as before. Turn it on or off and set how far to tilt in the common settings.
+- **Jump to on-screen controls** — Tilt the left stick all the way and the cursor jumps to the button or list row in that direction. It works with plug-in knobs, EQ graph points, the browser lists and menus in Logic Pro, and in other apps such as Finder and Chrome. Tilt it gently and the cursor moves freely as before. Turn it on or off and set how far to tilt in the Global Settings.
 
 - **Presets for each DAW** — Keep presets for each app. Pick the button layout you like, and import or export your settings file.
 
@@ -168,7 +168,7 @@ You can assign actions to the buttons. Connect a DualSense controller over USB-C
 - **Layer switching** — While the layer button (default: L2) is held, the buttons use a second set of assignments, so you can assign more actions.
 
 <p align="center">
-  <img src="images/feature-layer.gif" alt="Main window switching between the normal page and the "while L1 is held" page; the L1 label and the assignments change.">
+  <img src="images/feature-layer.gif" alt="Main window switching between the normal page and the “while the layer button is held” page; the layer button’s label and the assignments change.">
 </p>
 
 - **On-screen help** — Press the help button (default: CREATE) to see every assignment drawn around the controller.
