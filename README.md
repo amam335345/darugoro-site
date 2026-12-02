@@ -44,6 +44,8 @@ DaruGoroではボタン割り当てができ、DualSenseコントローラをUSB
 
 ### 特長
 
+- **左スティックで画面の部品へ** — 左スティックを深く倒すと、その向きにある画面のボタンや一覧の行へカーソルが移ります。Logic Pro のプラグインのつまみ・EQ のグラフの点・ブラウザの一覧・メニューのほか、Finder や Chrome などのアプリでも使えます。軽く倒すと、今までどおり自由に動きます。共通設定で入り切りと倒し具合を変えられます。
+
 - **DAWアプリごとのプリセット** — アプリごとにプリセットを用意できます。自分の好きなボタン配置を選べ、設定ファイルのインポート/エクスポートもできます。
 
 <p align="center">
@@ -56,7 +58,7 @@ DaruGoroではボタン割り当てができ、DualSenseコントローラをUSB
   <img src="images/feature-sticks.jpg" alt="メインウインドウ。左右のスティックの札とスティックを枠で囲み、役割を選ぶ欄を重ねている。">
 </p>
 
-- **タッチパッドでマウス操作** — DualSenseのタッチパッドで、マウス移動・タップクリック・ドラッグ・Forceクリックができます。
+- **タッチパッドでマウス操作** — DualSenseのタッチパッドで、マウス移動・タップクリック・ドラッグ・Forceクリック・ピンチができます。軽く叩くとクリックする設定は、初めから入になっています。ピンチは、Logic Pro 向けの縦横の拡大／縮小と、Mac のトラックパッドと同じ拡大／縮小から選べます。
 
 <p align="center">
   <img src="images/feature-touchpad.jpg" alt="操作ヘルプ。タッチパッドの操作の一覧を枠で囲んでいる。">
@@ -68,7 +70,7 @@ DaruGoroではボタン割り当てができ、DualSenseコントローラをUSB
   <img src="images/feature-radial.jpg" alt="メインウインドウにプリセットの円を重ね、R2 の札を枠で囲んでいる。">
 </p>
 
-- **レイヤー切り替え** — レイヤー切り替えボタン(デフォルト:L1)を押している間のボタン割り当てできるため、割り当てを拡張できます。
+- **レイヤー切り替え** — レイヤー切り替えボタン(デフォルト:L2)を押している間のボタン割り当てできるため、割り当てを拡張できます。
 
 <p align="center">
   <img src="images/feature-layer.gif" alt="メインウインドウ。「通常」と「L1 を押している間」を切り替えると、L1 の札とボタンの割り当てが入れ替わる。">
@@ -137,6 +139,8 @@ You can assign actions to the buttons. Connect a DualSense controller over USB-C
 
 ### Features
 
+- **Jump to on-screen controls** — Tilt the left stick all the way and the cursor jumps to the button or list row in that direction. It works with plug-in knobs, EQ graph points, the browser lists and menus in Logic Pro, and in other apps such as Finder and Chrome. Tilt it gently and the cursor moves freely as before. Turn it on or off and set how far to tilt in the common settings.
+
 - **Presets for each DAW** — Keep presets for each app. Pick the button layout you like, and import or export your settings file.
 
 <p align="center">
@@ -149,7 +153,7 @@ You can assign actions to the buttons. Connect a DualSense controller over USB-C
   <img src="images/feature-sticks.jpg" alt="Main window with both stick labels and sticks outlined, and the role menu shown.">
 </p>
 
-- **Touchpad mouse** — Move the mouse, tap to click, drag and Force Click with the DualSense touchpad.
+- **Touchpad mouse** — Move the mouse, tap to click, drag, Force Click and pinch with the DualSense touchpad. Tap to click is on from the start. For pinch, choose zooming both ways for Logic Pro, or zooming just like a Mac trackpad.
 
 <p align="center">
   <img src="images/feature-touchpad.jpg" alt="On-screen help with the touchpad gesture list outlined.">
@@ -161,7 +165,7 @@ You can assign actions to the buttons. Connect a DualSense controller over USB-C
   <img src="images/feature-radial.jpg" alt="Preset menu over the main window, with the R2 label outlined.">
 </p>
 
-- **Layer switching** — While the layer button (default: L1) is held, the buttons use a second set of assignments, so you can assign more actions.
+- **Layer switching** — While the layer button (default: L2) is held, the buttons use a second set of assignments, so you can assign more actions.
 
 <p align="center">
   <img src="images/feature-layer.gif" alt="Main window switching between the normal page and the "while L1 is held" page; the L1 label and the assignments change.">
