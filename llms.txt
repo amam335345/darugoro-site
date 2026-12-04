@@ -10,7 +10,7 @@
 - Features: buttons send keyboard shortcuts; the sticks act as D-pad, scroll, mouse cursor or arrow keys; tilting the left stick all the way jumps the cursor to on-screen controls; the touchpad works as a mouse (tap to click, drag, Force Click, pinch); presets per app, switched with a circular menu (default: R2); a layer button (default: L2) gives a second set of assignments; on-screen help (default: CREATE).
 - Install: download the .dmg, or run `brew install --cask amam335345/darugoro/darugoro`. Signed with a Developer ID and notarized by Apple. It needs Accessibility access to send keys to the DAW.
 - DaruGoro is an independent app, not affiliated with, nor endorsed by, Sony Interactive Entertainment, Apple or PreSonus.
-- Author: amam (https://amamamam.com/)
+- Author: amam (https://amamamam.com/, https://x.com/am3am4am5am)
 
 ## Pages
 
