@@ -23,7 +23,9 @@
 <p align="center">無料 · macOS 12 以降 · Free · macOS 12 or later</p>
 
 <p align="center">
-  <img src="images/darugoro-help.gif" width="760" alt="操作ヘルプ。右スティックを倒すと、光る項目がボタンからボタンへ移っていく。 / On-screen help: tilting the right stick moves the highlight from one button's action to the next.">
+  <img src="images/hero-logic.gif" width="480" alt="Logic Pro を DualSense で操作する様子。左スティックを深く倒すと、カーソルがボタンやプラグインのつまみへ移る。CREATE でヘルプを出し、R2 でプリセットを選ぶ。 / Controlling Logic Pro with a DualSense: tilt the left stick all the way and the cursor jumps to buttons and plug-in controls. CREATE shows help; R2 picks a preset.">
+  <br>
+  <img src="images/hero-settings.gif" width="480" alt="DaruGoro のメインウインドウで、プリセットの割り当てを変え、共通設定を開く様子。 / Editing a preset's assignments and opening Global Settings in DaruGoro's main window.">
 </p>
 
 [日本語](#日本語) | [English](#english)
