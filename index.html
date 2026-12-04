@@ -57,6 +57,14 @@ html.hero-en .hero [data-hero="ja"],html:not(.hero-en) .hero [data-hero="en"]{di
 .note{font-size:14px;color:var(--muted)}
 .hero .note{text-align:center}
 .shot{margin:22px 0 0}.shot img{border:2px solid var(--line);border-radius:12px}
+/* ヒーローの動画（2本を順に流す） */
+.movies{position:relative}
+.movies video{display:none;width:100%;height:auto;aspect-ratio:960/618;background:var(--bg);border:2px solid var(--line);border-radius:12px}
+.movies video.on{display:block}
+.movies .vdesc{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.vtabs{display:flex;gap:8px;margin:10px 0 0;flex-wrap:wrap}
+.vtabs button{font:inherit;font-size:13px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer}
+.vtabs button[aria-pressed="true"]{color:var(--bg);background:var(--mint);border-color:var(--mint)}
 .ruler{display:flex;justify-content:space-between;font-size:12.5px;font-variant-numeric:tabular-nums;border-bottom:2px solid var(--line);padding:20px 0 0;margin-top:34px;position:sticky;top:0;z-index:5;background:var(--bg)}
 /* 目盛りの数字はトラックへの近道。押すとそのトラックへ移る。数字の横にトラックの名前 */
 .ruler a{display:flex;align-items:baseline;gap:5px;color:var(--faint);text-decoration:none;white-space:nowrap;padding:6px 6px 8px;border-radius:6px 6px 0 0;position:relative}
@@ -143,7 +151,7 @@ footer a{color:var(--muted)}
     margin-inline:calc(50% - min(580px, 50vw - 24px));padding:40px 0 24px}
   .hero>*{grid-column:1}
   .hero .shot{grid-column:2;grid-row:1 / span 8;margin:0 calc(-1 * max(0px, (100vw - 1160px) / 2)) 0 0}
-  .hero .shot img{border-radius:12px 0 0 12px;border-right:0}
+  .hero .shot img,.hero .shot video{border-radius:12px 0 0 12px;border-right:0}
   .hero .mark img{width:72px}
   .hero h1{font-size:64px}
   .hero .catch{font-size:26px}
@@ -153,7 +161,7 @@ footer a{color:var(--muted)}
 @media(max-width:899px){
   /* 幅が狭いときは、画面の絵を右の端まで出して片寄せにする */
   .hero .shot{margin-right:-16px}
-  .hero .shot img{border-radius:12px 0 0 12px;border-right:0}
+  .hero .shot img,.hero .shot video{border-radius:12px 0 0 12px;border-right:0}
 }
 </style></head><body><div class="wrap">
 <header><img src="images/icon.png" alt=""><span class="name">DaruGoro</span>
@@ -168,7 +176,18 @@ footer a{color:var(--muted)}
   <a class="btn mint" href="https://github.com/amam335345/darugoro-site/releases/latest/download/DaruGoro.dmg" lang="en">Download for Mac</a>
   <p class="note" data-hero="ja">無料 · macOS 12 以降</p>
   <p class="note" data-hero="en" lang="en">Free · macOS 12 or later</p>
-  <div class="shot"><img src="images/main-window.png" width="1600" height="1030" alt="DaruGoro settings window showing a Logic Pro preset: each controller button is labelled with the shortcut it sends."></div>
+  <div class="shot movies">
+    <video id="hero-logic" class="on" src="images/hero-logic.mp4" poster="images/hero-logic.jpg" width="960" height="618" autoplay muted loop playsinline preload="auto" aria-describedby="hero-logic-ja hero-logic-en"></video>
+    <video id="hero-settings" src="images/hero-settings.mp4" poster="images/hero-settings.jpg" width="960" height="618" muted playsinline preload="none" aria-describedby="hero-settings-ja hero-settings-en"></video>
+    <p class="vdesc" aria-hidden="true" id="hero-logic-ja" data-hero="ja">Logic Pro を DualSense で操作する様子。左スティックを深く倒すと、カーソルがボタンやプラグインのつまみへ移る。CREATE でヘルプを出し、R2 でプリセットを選ぶ。</p>
+    <p class="vdesc" aria-hidden="true" id="hero-logic-en" data-hero="en" lang="en">Controlling Logic Pro with a DualSense: tilt the left stick all the way and the cursor jumps to buttons and plug-in controls. CREATE shows help; R2 picks a preset.</p>
+    <p class="vdesc" aria-hidden="true" id="hero-settings-ja" data-hero="ja">DaruGoro のメインウインドウで、プリセットの割り当てを変え、共通設定を開く様子。</p>
+    <p class="vdesc" aria-hidden="true" id="hero-settings-en" data-hero="en" lang="en">Editing a preset's assignments and opening Global Settings in DaruGoro's main window.</p>
+    <div class="vtabs" role="group" aria-label="Video">
+      <button type="button" data-movie="hero-logic" aria-pressed="true"><span data-hero="ja">Logic Pro で操作</span><span data-hero="en" lang="en">Using Logic Pro</span></button>
+      <button type="button" data-movie="hero-settings" aria-pressed="false"><span data-hero="ja">メインウインドウで設定</span><span data-hero="en" lang="en">Setting up in the main window</span></button>
+    </div>
+  </div>
 </div>
 
 <!-- ================= 日本語 ================= -->
@@ -450,5 +469,31 @@ footer a{color:var(--muted)}
     window.addEventListener('resize', update);
     update();
   });
+</script>
+<script>
+/* ヒーローの動画: 1本目が終わったら2本目、2本目が終わったら1本目へ。下のボタンで選べる */
+(function () {
+  var vids = { 'hero-logic': document.getElementById('hero-logic'), 'hero-settings': document.getElementById('hero-settings') };
+  if (!vids['hero-logic'] || !vids['hero-settings']) return;
+  var order = ['hero-logic', 'hero-settings'];
+  var buttons = document.querySelectorAll('.vtabs button');
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(id, play) {
+    order.forEach(function (k) {
+      var v = vids[k], on = k === id;
+      v.classList.toggle('on', on);
+      if (on) { v.currentTime = 0; if (play) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } }
+      else v.pause();
+    });
+    for (var i = 0; i < buttons.length; i++) buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute('data-movie') === id ? 'true' : 'false');
+  }
+  order.forEach(function (k, i) {
+    vids[k].loop = false;
+    vids[k].addEventListener('ended', function () { show(order[(i + 1) % order.length], true); });
+  });
+  vids['hero-logic'].addEventListener('playing', function () { vids['hero-settings'].preload = 'auto'; }, { once: true });
+  for (var j = 0; j < buttons.length; j++) buttons[j].addEventListener('click', function () { show(this.getAttribute('data-movie'), true); });
+  if (still) { vids['hero-logic'].removeAttribute('autoplay'); vids['hero-logic'].pause(); }
+})();
 </script>
 </body></html>
