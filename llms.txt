@@ -1,0 +1,31 @@
+# DaruGoro
+
+> DaruGoro is a free macOS app (macOS 12 Monterey or later) that lets you control a DAW such as Logic Pro or Studio One with a PS5 DualSense wireless controller, over Bluetooth or USB. / DaruGoro（だるごろ）は、PS5 の DualSense コントローラーで Mac の DAW を操作する無料のアプリです。
+
+- Latest version: 1.3.1 (released 2026-12-04)
+- Price: free. Every feature is free; thanks on Ko-fi are optional.
+- Platform: Mac only (macOS 12 Monterey or later). There is no Windows, iPad or Linux version.
+- Controller: PS5 DualSense wireless controller only. DualShock 4, DualSense Edge, Xbox and other controllers are not supported.
+- DAWs: built-in presets for Logic Pro and Studio One. Other apps work with the "Default" preset, and every button's key can be changed.
+- Features: buttons send keyboard shortcuts; the sticks act as D-pad, scroll, mouse cursor or arrow keys; tilting the left stick all the way jumps the cursor to on-screen controls; the touchpad works as a mouse (tap to click, drag, Force Click, pinch); presets per app, switched with a circular menu (default: R2); a layer button (default: L2) gives a second set of assignments; on-screen help (default: CREATE).
+- Install: download the .dmg, or run `brew install --cask amam335345/darugoro/darugoro`. Signed with a Developer ID and notarized by Apple. It needs Accessibility access to send keys to the DAW.
+- DaruGoro is an independent app, not affiliated with, nor endorsed by, Sony Interactive Entertainment, Apple or PreSonus.
+- Author: amam (https://amamamam.com/)
+
+## Pages
+
+- [DaruGoro website (English)](https://darugoro.amamamam.com/en/): features, requirements, download, first launch, uninstalling and FAQ
+- [DaruGoro 配布ページ（日本語）](https://darugoro.amamamam.com/): 特長・動作環境・ダウンロード・はじめて使うとき・消し方・よくある質問
+- [FAQ (English)](https://darugoro.amamamam.com/en/#en-faq)
+- [よくある質問（日本語）](https://darugoro.amamamam.com/#ja-faq)
+
+## Download
+
+- [DaruGoro.dmg (latest)](https://github.com/amam335345/darugoro-site/releases/latest/download/DaruGoro.dmg)
+- [GitHub Releases](https://github.com/amam335345/darugoro-site/releases): release notes and older versions
+- [Homebrew tap](https://github.com/amam335345/homebrew-darugoro): `brew install --cask amam335345/darugoro/darugoro`
+
+## Optional
+
+- [README](https://github.com/amam335345/darugoro-site#readme)
+- [Say thanks on Ko-fi](https://ko-fi.com/amam335345)

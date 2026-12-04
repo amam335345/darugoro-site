@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://github.com/amam335345/darugoro-site/releases/latest/download/DaruGoro.dmg"><b>Download for Mac (.dmg)</b></a> ·
-  <a href="https://amam335345.github.io/darugoro-site/">配布ページ / Website</a> ·
+  <a href="https://darugoro.amamamam.com/">配布ページ / Website</a> ·
   <a href="https://github.com/amam335345/darugoro-site/releases">Releases</a>
 </p>
 
@@ -105,8 +105,8 @@ DaruGoro は無料です。Developer ID で署名し、Apple の公証を受け�
 - **[DaruGoro をダウンロード（.dmg）](https://github.com/amam335345/darugoro-site/releases/latest/download/DaruGoro.dmg)**
 - Homebrew を使っているときは、`brew install --cask amam335345/darugoro/darugoro` でも入れられます（新しい版にするときは `brew upgrade --cask darugoro`）。
 - 更新内容と過去の版は [Releases](https://github.com/amam335345/darugoro-site/releases) にあります。
-- はじめて使うときの手順は、配布ページの[「はじめて使うとき」](https://amam335345.github.io/darugoro-site/#ja-first-launch)に書いています。
-- アプリの消し方は、配布ページの[「アプリの消し方」](https://amam335345.github.io/darugoro-site/#ja-uninstall)に書いています。
+- はじめて使うときの手順は、配布ページの[「はじめて使うとき」](https://darugoro.amamamam.com/#ja-first-launch)に書いています。
+- アプリの消し方は、配布ページの[「アプリの消し方」](https://darugoro.amamamam.com/#ja-uninstall)に書いています。
 
 ### 動作環境
 
@@ -200,8 +200,8 @@ DaruGoro is free. The app is signed with a Developer ID and notarized by Apple.
 - **[Download DaruGoro (.dmg)](https://github.com/amam335345/darugoro-site/releases/latest/download/DaruGoro.dmg)**
 - With Homebrew, you can also run `brew install --cask amam335345/darugoro/darugoro` (update with `brew upgrade --cask darugoro`).
 - Release notes and older versions are on [Releases](https://github.com/amam335345/darugoro-site/releases).
-- For setup steps, see [First launch](https://amam335345.github.io/darugoro-site/#en-first-launch) on the website.
-- To remove the app, see [Uninstalling](https://amam335345.github.io/darugoro-site/#en-uninstall) on the website.
+- For setup steps, see [First launch](https://darugoro.amamamam.com/en/#en-first-launch) on the website.
+- To remove the app, see [Uninstalling](https://darugoro.amamamam.com/en/#en-uninstall) on the website.
 
 ### Requirements
 

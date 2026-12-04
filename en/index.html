@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DaruGoro — Control your DAW with a DualSense controller</title>
+<meta name="description" content="DaruGoro is a free Mac app that turns a PS5 DualSense controller into a controller for Logic Pro and Studio One.">
+<meta name="theme-color" content="#2a2d3a">
+<link rel="icon" type="image/png" href="../images/icon.png">
+<link rel="canonical" href="https://darugoro.amamamam.com/en/">
+<link rel="alternate" hreflang="ja" href="https://darugoro.amamamam.com/">
+<link rel="alternate" hreflang="en" href="https://darugoro.amamamam.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://darugoro.amamamam.com/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DaruGoro">
+<meta property="og:title" content="DaruGoro — Control your DAW with a DualSense controller">
+<meta property="og:description" content="DaruGoro is a free Mac app that turns a PS5 DualSense controller into a controller for Logic Pro and Studio One.">
+<meta property="og:url" content="https://darugoro.amamamam.com/en/">
+<meta property="og:image" content="https://darugoro.amamamam.com/images/hero-logic.jpg">
+<meta property="og:image:width" content="960"><meta property="og:image:height" content="618">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DaruGoro — Control your DAW with a DualSense controller">
+<meta name="twitter:description" content="DaruGoro is a free Mac app that turns a PS5 DualSense controller into a controller for Logic Pro and Studio One.">
+<meta name="twitter:image" content="https://darugoro.amamamam.com/images/hero-logic.jpg">
+<link rel="stylesheet" href="../site.css">
+<!-- 版と公開日は scripts/set-version.sh で書き換える。FAQ の JSON-LD はページの「よくある質問」と同じ文にする -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "DaruGoro",
+ "alternateName": "だるごろ",
+ "url": "https://darugoro.amamamam.com/en/",
+ "inLanguage": "en",
+ "description": "DaruGoro is a free Mac app that turns a PS5 DualSense controller into a controller for Logic Pro and Studio One.",
+ "applicationCategory": "MultimediaApplication",
+ "operatingSystem": "macOS 12 Monterey or later",
+ "softwareRequirements": "PS5 DualSense wireless controller (Bluetooth or USB)",
+ "softwareVersion": "1.3.1",
+ "dateModified": "2026-12-04",
+ "downloadUrl": "https://github.com/amam335345/darugoro-site/releases/latest/download/DaruGoro.dmg",
+ "releaseNotes": "https://github.com/amam335345/darugoro-site/releases",
+ "image": "https://darugoro.amamamam.com/images/icon.png",
+ "screenshot": "https://darugoro.amamamam.com/images/hero-logic.jpg",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "JPY"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "amam",
+  "url": "https://amamamam.com/",
+  "sameAs": [
+   "https://github.com/amam335345",
+   "https://ko-fi.com/amam335345"
+  ]
+ },
+ "sameAs": [
+  "https://github.com/amam335345/darugoro-site"
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "en",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is DaruGoro free?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. DaruGoro is free, and every feature is free. Saying thanks on Ko-fi is optional and changes nothing in the app."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it work on Windows or iPad?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. DaruGoro is a Mac-only app and runs on macOS 12 Monterey or later. There is no Windows, iPad or Linux version."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which controllers are supported?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The PS5 DualSense wireless controller, over Bluetooth or a USB cable. DualShock 4 (PS4), DualSense Edge, Xbox and other controllers are not supported."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which DAWs does it work with?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It comes with presets for Logic Pro and Studio One. Other apps work with the “Default” preset. You can change the keys assigned to each button."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is it an official Sony or Apple app?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. DaruGoro is an independent app, not affiliated with, nor endorsed by, Sony Interactive Entertainment, Apple or PreSonus."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I install it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Download the .dmg from the Download section of this page, or run brew install --cask amam335345/darugoro/darugoro with Homebrew. The app is signed with a Developer ID and notarized by Apple. See First launch for the setup steps."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I uninstall it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Choose “データを消して終了…” (Erase Data and Quit) in the menu to remove your presets and settings, then move DaruGoro.app to the Trash. See Uninstalling for details."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why does it need Accessibility access?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It is needed to send keys to your DAW. Turn on DaruGoro in System Settings › Privacy & Security › Accessibility."
+   }
+  }
+ ]
+}
+</script>
+</head><body><div class="wrap">
+<header><img src="../images/icon.png" alt=""><span class="name">DaruGoro</span>
+<nav aria-label="Language"><a href="../" hreflang="ja" lang="ja">日本語</a><a href="./" hreflang="en" aria-current="page">English</a></nav></header>
+
+<div class="hero" id="top">
+  <div class="mark"><img src="../images/icon.png" width="96" height="96" alt="DaruGoro app icon"><h1>DaruGoro</h1></div>
+  <p class="catch" lang="en">A Mac app that lets you tinker with your DAW like a game</p>
+  <p class="tag" lang="en">Control your DAW from the sofa — with a PS5 DualSense controller.</p>
+  <a class="btn mint" href="https://github.com/amam335345/darugoro-site/releases/latest/download/DaruGoro.dmg" lang="en">Download for Mac</a>
+  <p class="note" lang="en">Free · macOS 12 or later</p>
+  <div class="shot movies">
+    <video id="hero-logic" class="on" src="../images/hero-logic.mp4" poster="../images/hero-logic.jpg" width="960" height="618" autoplay muted loop playsinline preload="auto" aria-describedby="hero-logic-en"></video>
+    <video id="hero-settings" src="../images/hero-settings.mp4" poster="../images/hero-settings.jpg" width="960" height="618" muted playsinline preload="none" aria-describedby="hero-settings-en"></video>
+    <p class="vdesc" aria-hidden="true" id="hero-logic-en" lang="en">Controlling Logic Pro with a DualSense: tilt the left stick all the way and the cursor jumps to buttons and plug-in controls. CREATE shows help; R2 picks a preset.</p>
+    <p class="vdesc" aria-hidden="true" id="hero-settings-en" lang="en">Editing a preset's assignments and opening Global Settings in DaruGoro's main window.</p>
+    <div class="vtabs" role="group" aria-label="Video">
+      <button type="button" data-movie="hero-logic" aria-pressed="true">Using Logic Pro</button>
+      <button type="button" data-movie="hero-settings" aria-pressed="false">Setting up in the main window</button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= English ================= -->
+<div id="english" lang="en">
+<nav class="ruler" aria-label="Jump to a track"><a href="#en-about" title="What is DaruGoro?"><span class="n">1</span><span class="t">About</span></a><a href="#en-for" title="Who it’s for"><span class="n">2</span><span class="t">For you</span></a><a href="#en-features" title="Features"><span class="n">3</span><span class="t">Features</span></a><a href="#en-motion" title="In motion"><span class="n">4</span><span class="t">Motion</span></a><a href="#en-req" title="Requirements"><span class="n">5</span><span class="t">Requirements</span></a><a href="#download" title="Download"><span class="n">6</span><span class="t">Download</span></a><a href="#en-first-launch" title="First launch"><span class="n">7</span><span class="t">First launch</span></a><a href="#en-uninstall" title="Uninstalling"><span class="n">8</span><span class="t">Uninstall</span></a><a href="#en-thanks" title="Say thanks / Trademarks"><span class="n">9</span><span class="t">Thanks</span></a><a href="#en-faq" title="FAQ"><span class="n">10</span><span class="t">FAQ</span></a></nav>
+<div class="track" id="en-about">
+  <div class="thead"><span class="dot"></span><b>Track 1 — What is DaruGoro?</b><span>About</span></div>
+  <div class="lane">
+    <p class="lead">DaruGoro is a macOS app built around one idea: without staying glued to your desk, lounge around lazily while you run your DAW with a DualSense (PS5) controller.</p>
+    <p class="lead">You can assign actions to the buttons. Connect a DualSense controller over USB-C or Bluetooth, and use it in place of your mouse and keyboard.</p>
+  </div>
+</div>
+
+<div class="track" id="en-for">
+  <div class="thead"><span class="dot"></span><b>Track 2 — Who it’s for</b><span>For you</span></div>
+  <div class="lane">
+    <ul class="req"><li>Anyone who wants to record with an instrument in hand, without going back to the desk</li><li>Anyone who wants to use a controller as an extra input device</li><li>Anyone who has simply had enough of the keyboard</li></ul>
+  </div>
+</div>
+
+<div class="track" id="en-features">
+  <div class="thead"><span class="dot"></span><b>Track 3 — Features</b><span>Logic Pro / Studio One</span></div>
+  <div class="lane">
+    <div class="region"><b>Jump to on-screen controls</b><p>Tilt the left stick all the way and the cursor jumps to the button or list row in that direction. It works with plug-in knobs, EQ graph points, the browser lists and menus in Logic Pro, and in other apps such as Finder and Chrome. Tilt it gently and the cursor moves freely as before. Turn it on or off and set how far to tilt in the Global Settings.</p></div>
+    <div class="region o"><b>Presets for each DAW</b><p>Keep presets for each app. Pick the button layout you like, and import or export your settings file.</p><img class="feat" src="../images/feature-presets.jpg" alt="Main window with the preset list on the left outlined." loading="lazy"></div>
+    <div class="region"><b>Sticks, your way</b><p>Choose D-pad (works like a gamepad's D-pad), scroll, mouse cursor or arrow keys.</p><img class="feat" src="../images/feature-sticks.jpg" alt="Main window with both stick labels and sticks outlined, and the role menu shown." loading="lazy"></div>
+    <div class="region o"><b>Touchpad mouse</b><p>Move the mouse, tap to click, drag, Force Click and pinch with the DualSense touchpad. Tap to click is on from the start. For pinch, choose zooming both ways for Logic Pro, or zooming just like a Mac trackpad.</p><img class="feat" src="../images/feature-touchpad.jpg" alt="On-screen help with the touchpad gesture list outlined." loading="lazy"></div>
+    <div class="region"><b>Preset switching</b><p>Press the preset button (default: R2) to show your presets in a circular menu, and switch between them easily with the stick.</p><img class="feat" src="../images/feature-radial.jpg" alt="Preset menu over the main window, with the R2 label outlined." loading="lazy"></div>
+    <div class="region o"><b>Layer switching</b><p>While the layer button (default: L2) is held, the buttons use a second set of assignments, so you can assign more actions.</p><img class="feat" src="../images/feature-layer.gif" alt="Main window switching between the normal page and the “while the layer button is held” page; the layer button’s label and the assignments change." loading="lazy"></div>
+    <div class="region"><b>On-screen help</b><p>Press the help button (default: CREATE) to see every assignment drawn around the controller.</p><img class="feat" src="../images/feature-help.jpg" alt="On-screen help with the CREATE label outlined." loading="lazy"></div>
+  </div>
+</div>
+
+<div class="track" id="en-motion">
+  <div class="thead"><span class="dot"></span><b>Track 4 — In motion</b><span>GIF</span></div>
+  <div class="lane">
+    <figure><img src="../images/darugoro-help.gif" width="760" height="404" loading="lazy" alt="On-screen help: tilting the right stick moves the highlight from one button's action to the next."><figcaption>On-screen help. Open it with the help button (CREATE), then tilt the right stick to light up what each button does.</figcaption></figure>
+    <figure class="nob"><img src="../images/darugoro-radial.gif" width="420" height="420" loading="lazy" alt="Preset menu: hold the preset button (R2), pick a preset with the right stick, release to switch."><figcaption>Hold the preset button (R2), pick with the right stick, and release to switch presets.</figcaption></figure>
+    <figure><img src="../images/darugoro-cards.gif" width="760" height="573" loading="lazy" alt="Settings window: selecting a button shows its key, modifiers and role below."><figcaption>Pick a button in the settings window to change the key it sends.</figcaption></figure>
+  </div>
+</div>
+
+<div class="track" id="en-req">
+  <div class="thead"><span class="dot"></span><b>Track 5 — Requirements</b><span>macOS 12+</span></div>
+  <div class="lane">
+    <ul class="req"><li>macOS 12 Monterey or later</li><li>A PS5 DualSense wireless controller (Bluetooth or USB)</li><li>Logic Pro or Studio One (other apps work with the “Default” preset)</li></ul>
+  </div>
+</div>
+
+<div class="track" id="download">
+  <div class="thead"><span class="dot"></span><b>Track 6 — Download</b><span>Free</span></div>
+  <div class="lane dl">
+    <div class="region m"><b>DaruGoro is free</b><p>The app is signed with a Developer ID and notarized by Apple.</p></div>
+    <a class="btn mint" href="https://github.com/amam335345/darugoro-site/releases/latest/download/DaruGoro.dmg">Download DaruGoro (.dmg)</a>
+    <p class="note verline">Latest version: <span class="ver">1.3.1</span> (released <time class="ver-date" datetime="2026-12-04">2026-12-04</time>)</p>
+    <p class="note">Release notes and older versions are on <a href="https://github.com/amam335345/darugoro-site/releases">GitHub Releases</a>.</p>
+    <div class="brew">
+      <b>Install with Homebrew</b>
+      <div class="cmd"><code>brew install --cask amam335345/darugoro/darugoro</code><button type="button" class="copy" data-done="Copied">Copy</button></div>
+      <p class="note">Paste it into Terminal and run it. To update, run <code>brew upgrade --cask darugoro</code>.</p>
+    </div>
+  </div>
+</div>
+
+<div class="track" id="en-first-launch">
+  <div class="thead"><span class="dot"></span><b>Track 7 — First launch</b><span>4 steps</span></div>
+  <div class="lane">
+    <ol class="steps">
+      <li><div><p><b>Connect the controller.</b> Hold the PS button and the CREATE button together until the light bar flashes, then connect “DualSense Wireless Controller” in <span class="path">System Settings › Bluetooth</span>. A USB cable also works.</p></div></li>
+      <li><div><p><b>Open DaruGoro</b> and allow Accessibility access when asked: <span class="path">System Settings › Privacy &amp; Security › Accessibility</span>, then turn on DaruGoro. This is needed to send keys to your DAW.</p></div></li>
+      <li><div><p><b>Bring your DAW to the front.</b> When the top of the DaruGoro window shows your DAW and a preset, you are ready.</p></div></li>
+      <li><div><p><b>Press a button.</b> The assigned shortcut is sent to the DAW. Press CREATE any time to see what each button does.</p></div></li>
+    </ol>
+  </div>
+</div>
+
+<div class="track" id="en-uninstall">
+  <div class="thead"><span class="dot"></span><b>Track 8 — Uninstalling</b><span>Remove</span></div>
+  <div class="lane">
+    <p class="lead">If you only move DaruGoro.app to the Trash, your presets and settings stay on your Mac, and they come back when you install it again. To remove everything:</p>
+    <ol class="steps">
+      <li><div><p><b>Choose “データを消して終了…” (Erase Data and Quit).</b> It is in the DaruGoro menu, just above “DaruGoroを終了” (Quit DaruGoro), and in the menu of the DaruGoro icon in the menu bar. The menus are in Japanese for now.</p></div></li>
+      <li><div><p><b>Click “消して終了” (Erase and Quit).</b> DaruGoro removes your presets, settings and its Accessibility permission, then quits.</p></div></li>
+      <li><div><p><b>Move DaruGoro.app to the Trash</b> and empty the Trash.</p></div></li>
+    </ol>
+    <p class="note">If DaruGoro is still listed in <span class="path">System Settings › Privacy &amp; Security › Accessibility</span>, select it and click “−”.</p>
+    <p class="note">If you installed with Homebrew, run <code>brew uninstall --zap --cask darugoro</code> in Terminal to remove the app together with your presets and settings. Remove it from the Accessibility list by hand, as above.</p>
+    <p style="margin:0"><b>If you already deleted the app</b>, you can remove the leftovers by hand:</p>
+    <ol class="steps">
+      <li><div><p><b>Remove the saved data.</b> In Finder, choose <span class="path">Go › Go to Folder…</span> (Shift-Command-G), open each of these, and move them to the Trash (skip any that do not exist):</p>
+        <ul class="paths">
+          <li><code>~/Library/Application Support/DaruGoro</code> (presets, Global Settings and imported key command lists)</li>
+          <li><code>~/Library/Preferences/com.amamamam.DaruGoro.plist</code> (app settings)</li>
+          <li><code>~/Library/Saved Application State/com.amamamam.DaruGoro.savedState</code> (window state)</li>
+          <li><code>~/Library/Caches/com.amamamam.DaruGoro</code> (cache)</li>
+        </ul></div></li>
+      <li><div><p><b>Remove Accessibility access.</b> In <span class="path">System Settings › Privacy &amp; Security › Accessibility</span>, select DaruGoro and click “−”.</p></div></li>
+      <li><div><p><b>Empty the Trash.</b></p></div></li>
+    </ol>
+    <p class="note">DaruGoro does not install login items, background helpers or drivers, so nothing else is left behind.</p>
+  </div>
+</div>
+
+<div class="track" id="en-thanks">
+  <div class="thead"><span class="dot"></span><b>Track 9 — Say thanks / Trademarks</b><span>Ko-fi</span></div>
+  <div class="lane">
+    <div class="region s"><b>Say thanks</b><p>DaruGoro is free. If it helps you, I'd be glad if you sent a thank-you on Ko-fi. It would encourage me to keep developing the app. Every feature works even if you don't. There are no replies or rewards.</p></div>
+    <p style="margin:0"><a href="https://ko-fi.com/amam335345" target="_blank" rel="noopener">Say thanks on Ko-fi →</a></p>
+    <p class="tm"><b>Trademarks.</b> DualSense, PlayStation and PS5 are trademarks or registered trademarks of Sony Interactive Entertainment Inc., Logic Pro is a trademark or registered trademark of Apple Inc., and Studio One is a trademark or registered trademark of PreSonus Audio Electronics, Inc. DaruGoro is not affiliated with, nor endorsed by, these companies.</p>
+  </div>
+</div>
+<div class="track" id="en-faq">
+  <div class="thead"><span class="dot"></span><b>Track 10 — FAQ</b><span>Questions</span></div>
+  <div class="lane faq">
+    <div class="region s"><b>Is DaruGoro free?</b><p>Yes. DaruGoro is free, and every feature is free. Saying thanks on Ko-fi is optional and changes nothing in the app.</p></div>
+    <div class="region s"><b>Does it work on Windows or iPad?</b><p>No. DaruGoro is a Mac-only app and runs on macOS 12 Monterey or later. There is no Windows, iPad or Linux version.</p></div>
+    <div class="region s"><b>Which controllers are supported?</b><p>The PS5 DualSense wireless controller, over Bluetooth or a USB cable. DualShock 4 (PS4), DualSense Edge, Xbox and other controllers are not supported.</p></div>
+    <div class="region s"><b>Which DAWs does it work with?</b><p>It comes with presets for Logic Pro and Studio One. Other apps work with the “Default” preset. You can change the keys assigned to each button.</p></div>
+    <div class="region s"><b>Is it an official Sony or Apple app?</b><p>No. DaruGoro is an independent app, not affiliated with, nor endorsed by, Sony Interactive Entertainment, Apple or PreSonus.</p></div>
+    <div class="region s"><b>How do I install it?</b><p>Download the .dmg from the <a href="#download">Download</a> section of this page, or run <code>brew install --cask amam335345/darugoro/darugoro</code> with Homebrew. The app is signed with a Developer ID and notarized by Apple. See <a href="#en-first-launch">First launch</a> for the setup steps.</p></div>
+    <div class="region s"><b>How do I uninstall it?</b><p>Choose “データを消して終了…” (Erase Data and Quit) in the menu to remove your presets and settings, then move DaruGoro.app to the Trash. See <a href="#en-uninstall">Uninstalling</a> for details.</p></div>
+    <div class="region s"><b>Why does it need Accessibility access?</b><p>It is needed to send keys to your DAW. Turn on DaruGoro in <span class="path">System Settings › Privacy &amp; Security › Accessibility</span>.</p></div>
+  </div>
+</div>
+</div>
+
+<footer lang="en"><span>© 2026 amam</span><a href="https://github.com/amam335345/darugoro-site/releases">Releases</a><span>DaruGoro is an independent app, not affiliated with Sony Interactive Entertainment, Apple or PreSonus.</span></footer>
+</div>
+<div class="bottombar"><span>Free · macOS 12+</span><a class="btn mint" href="https://github.com/amam335345/darugoro-site/releases/latest/download/DaruGoro.dmg">Download</a></div>
+<script src="../site.js"></script>
+</body></html>
