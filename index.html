@@ -23,36 +23,38 @@
   --lane:#343848;        /* アプリのカード */
   --lane2:#2e3240;
   --line:#434859;
-  --text:#e6e8ee;--muted:#a9aebf;--faint:#7c8296;
+  --text:#e6e8ee;--muted:#c9cdd9;--faint:#a3a8b8;
   --mint:#9ad8ba;--mint-ink:#123528;   /* ロゴのミント＝通常の差し色 */
   --layer:#8fb2f0;--layer-ink:#102a5c; /* レイヤーの青（R2・L1） */
   --slate:#3a3f52}
 *{box-sizing:border-box}[id]{scroll-margin-top:16px}.track[id]{scroll-margin-top:56px}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Segoe UI","Noto Sans JP",sans-serif;line-height:1.7;-webkit-text-size-adjust:100%}
-/* 見出し・ボタンは、ロゴの太く丸い線に合わせて丸みのある字 */
-.round,.hero h1,.thead b,.btn,header .name{font-family:ui-rounded,"SF Pro Rounded","Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif}
+/* 字は Mac の標準の字だけ（英字 SF Pro、日本語ヒラギノ角ゴシック）。Web フォントは使わない。
+   太さは本物の太さだけ: 本文 400（W3）、見出し・キャッチ・トラック名・ボタン・太字 600（W6）、名前 500 */
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,system-ui,"Hiragino Sans","Hiragino Kaku Gothic ProN","Segoe UI","Noto Sans JP",sans-serif;line-height:1.7;-webkit-text-size-adjust:100%}
+b,strong{font-weight:600}
 a{color:var(--mint)}img{max-width:100%;height:auto;display:block}
 .wrap{max-width:780px;margin:0 auto;padding:0 16px 56px}
-header{display:flex;align-items:center;gap:10px;padding:16px 0;font-weight:700}
+header{display:flex;align-items:center;gap:10px;padding:16px 0;font-weight:600}
+header .name{font-weight:500;letter-spacing:-.02em}
 header img{width:28px;height:28px;border-radius:7px}
 header nav{margin-left:auto;font-weight:400;font-size:14px;display:flex;gap:16px}
 header nav a{color:var(--muted);text-decoration:none}
 .hero{padding:28px 0 8px}
 .hero .mark{display:flex;align-items:center;gap:clamp(14px,3.5vw,22px)}
 .hero .mark img{width:clamp(64px,17vw,96px);height:auto;border-radius:22%;flex:none}
-.hero h1{font-size:clamp(46px,13vw,84px);line-height:1.02;margin:0;letter-spacing:-.01em}
+.hero h1{font-size:clamp(46px,13vw,84px);line-height:1.02;margin:0;font-weight:500;letter-spacing:-.02em}
 /* 名前 → キャッチ（惹く）→ 説明文（何のアプリかを補う） */
-.hero .catch{font-family:ui-rounded,"SF Pro Rounded","Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;font-weight:700;font-size:clamp(21px,5.8vw,28px);line-height:1.35;color:var(--mint);margin:18px 0 0}
+.hero .catch{font-weight:600;font-size:clamp(23px,6.4vw,30px);line-height:1.35;color:#c2f2da;margin:18px 0 0} /* 暗い地でくっきり見えるよう、ロゴより明るいミント */
 .hero .catch span{display:inline-block} /* 句の途中で折り返さない */
 .hero .catch{text-wrap:balance} /* 折り返すときは行の長さを揃える */
-.hero .tag{font-size:14.5px;color:var(--muted);margin:8px 0 0}
+.hero .tag{font-size:16px;color:var(--text);margin:8px 0 0}
 /* ヒーローは片方の言語だけ出す。Mac の言語で決め、上の「日本語／English」で切り替える */
 html.hero-en .hero [data-hero="ja"],html:not(.hero-en) .hero [data-hero="en"]{display:none}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:700;font-size:16.5px;text-decoration:none;border:2px solid transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-weight:600;font-size:16.5px;text-decoration:none;border:2px solid transparent}
 .btn.mint{background:var(--mint);color:var(--mint-ink)}
 .hero .btn.mint{width:100%;margin:22px 0 4px}
-.note{font-size:13px;color:var(--muted)}
+.note{font-size:14px;color:var(--muted)}
 .hero .note{text-align:center}
 .shot{margin:22px 0 0}.shot img{border:2px solid var(--line);border-radius:12px}
 .ruler{display:flex;justify-content:space-between;font-size:12.5px;font-variant-numeric:tabular-nums;border-bottom:2px solid var(--line);padding:20px 0 0;margin-top:34px;position:sticky;top:0;z-index:5;background:var(--bg)}
@@ -68,7 +70,8 @@ html.hero-en .hero [data-hero="ja"],html:not(.hero-en) .hero [data-hero="en"]{di
 .thead{display:flex;align-items:center;gap:10px;background:var(--lane);padding:10px 14px;border-bottom:2px solid var(--line)}
 /* トラックの印は、ロゴと同じ「太い線の角丸」 */
 .thead .dot{width:13px;height:13px;border-radius:4px;border:3px solid var(--mint);flex:none}
-.thead b{font-size:15px}.thead span:last-child{margin-left:auto;font-size:12px;color:var(--muted)}
+.thead b{font-size:15px;font-weight:600}.thead span:last-child{margin-left:auto;font-size:12px;color:var(--muted);white-space:nowrap}
+@media(min-width:701px){.thead b{font-size:16px}}
 .lane{padding:14px;display:grid;gap:10px}
 .region{border-radius:10px;padding:12px 14px;background:#30473f;border:2px solid #3f6656}
 .region.o{background:#323d58;border-color:#4a5d8a}
@@ -77,23 +80,22 @@ html.hero-en .hero [data-hero="ja"],html:not(.hero-en) .hero [data-hero="en"]{di
 /* 特長: 地は1色、左の縁だけ ミント・青 の交互 */
 #ja-features .region,#en-features .region{background:var(--slate);border-color:#4c5268;border-left:6px solid var(--mint)}
 #ja-features .region.o,#en-features .region.o{border-left-color:var(--layer)}
-#ja-features .region p,#en-features .region p{color:#d6d9e3}
+#ja-features .region p,#en-features .region p{color:var(--text)}
 .region img.feat{margin-top:12px;border-radius:8px;border:2px solid #4c5268;max-width:100%;width:auto}
 .region b{display:block;font-size:15.5px;margin-bottom:2px}
-.region p{margin:0;font-size:14.5px;color:#d9e6df}
-.region.o p{color:#d8e0f2}.region.s p{color:#d6d9e3}
+.region p{margin:0;font-size:15.5px;color:var(--text)}
 figure{margin:0}figure img{border-radius:10px;border:2px solid var(--line)}
 figure.nob img{border:0;max-width:min(360px,90%);margin:0 auto}
 figcaption{font-size:13.5px;color:var(--muted);margin-top:6px;text-align:center}
 .steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:12px}
 .steps>li{counter-increment:s;display:flex;gap:12px;align-items:flex-start}
-.steps>li:before{content:counter(s);flex:none;width:28px;height:28px;border-radius:8px;background:var(--mint);color:var(--mint-ink);display:grid;place-items:center;font-weight:700;font-size:14px;margin-top:2px;font-family:ui-rounded,"SF Pro Rounded","Hiragino Maru Gothic ProN",sans-serif}
+.steps>li:before{content:counter(s);flex:none;width:28px;height:28px;border-radius:8px;background:var(--mint);color:var(--mint-ink);display:grid;place-items:center;font-weight:600;font-size:14px;margin-top:2px}
 .steps>li:nth-child(even):before{background:var(--layer);color:var(--layer-ink)}
 .steps>li>div{flex:1;min-width:0}
-.steps p{margin:0;font-size:15px}.path{font-weight:600}
+.steps p{margin:0;font-size:16px}.path{font-weight:600}
 code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;color:var(--mint);overflow-wrap:anywhere}
 .paths{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px;font-size:14.5px}
-.req{margin:0;padding-left:1.2em}.req li{margin:3px 0;font-size:15px}
+.req{margin:0;padding-left:1.2em}.req li{margin:3px 0;font-size:16px}
 .dl .btn{width:100%}
 .brew{border-top:2px solid var(--line);margin-top:4px;padding-top:12px}
 .brew b{display:block;font-size:15.5px;margin-bottom:8px}
@@ -113,6 +115,45 @@ footer a{color:var(--muted)}
   .bottombar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9;background:rgba(42,45,58,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:2px solid var(--line);padding:10px 14px;align-items:center;gap:12px}
   .bottombar span{font-size:13px;color:var(--muted)}
   .bottombar .btn{min-height:44px;flex:1}
+}
+/* ---------- 中央の細い1列をやめ、左右の端をそろえた広い配置 ---------- */
+.wrap{max-width:1240px;padding:0 40px 64px}
+@media(min-width:701px){.hero .btn.mint{width:auto;min-width:280px}.hero .note{text-align:left}}
+.lead,.steps p,.note{max-width:46em}
+@media(min-width:960px){
+  /* トラックの名前は左の列（DAW のトラックヘッダーの位置）、中身は右の列。全トラックで同じ線にそろえる */
+  .track{display:grid;grid-template-columns:232px minmax(0,1fr)}
+  .thead{flex-direction:column;align-items:flex-start;gap:6px;border-bottom:0;border-right:2px solid var(--line);padding:16px}
+  .thead span:last-child{margin-left:0}
+  .lane{padding:18px 22px}
+  #ja-features .region:has(img),#en-features .region:has(img){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);grid-template-rows:1fr auto auto 1fr;column-gap:28px;align-items:start}
+  #ja-features .region:has(img) b,#en-features .region:has(img) b{grid-column:1;grid-row:2}
+  #ja-features .region:has(img) p,#en-features .region:has(img) p{grid-column:1;grid-row:3}
+  .region img.feat{grid-column:2;grid-row:1 / -1;margin-top:0;justify-self:end;align-self:center;max-height:300px;width:auto}
+  #ja-motion .lane,#en-motion .lane{grid-template-columns:1fr 1fr;align-items:start}
+  #ja-motion figure:last-child,#en-motion figure:last-child{grid-column:1 / -1;max-width:760px}
+  .dl{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+  .dl .btn{grid-column:1}.dl>.note{grid-column:1}
+  .dl .region{grid-column:1}.dl .brew{grid-column:2;grid-row:1 / span 3;border-top:0;margin-top:0;padding-top:0}
+}
+
+/* ---------- 最初の画面を、アプリの画面を見せる非対称の構図に ---------- */
+@media(min-width:900px){
+  .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:56px;align-items:center;
+    margin-inline:calc(50% - min(580px, 50vw - 24px));padding:40px 0 24px}
+  .hero>*{grid-column:1}
+  .hero .shot{grid-column:2;grid-row:1 / span 8;margin:0 calc(-1 * max(0px, (100vw - 1160px) / 2)) 0 0}
+  .hero .shot img{border-radius:12px 0 0 12px;border-right:0}
+  .hero .mark img{width:72px}
+  .hero h1{font-size:64px}
+  .hero .catch{font-size:26px}
+  .hero .btn.mint{width:auto;min-width:260px;justify-self:start}
+  .hero .note{text-align:left}
+}
+@media(max-width:899px){
+  /* 幅が狭いときは、画面の絵を右の端まで出して片寄せにする */
+  .hero .shot{margin-right:-16px}
+  .hero .shot img{border-radius:12px 0 0 12px;border-right:0}
 }
 </style></head><body><div class="wrap">
 <header><img src="images/icon.png" alt=""><span class="name">DaruGoro</span>
