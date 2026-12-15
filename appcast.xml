@@ -6,6 +6,30 @@
         <description>DaruGoro の新しい版の一覧（アプリの中の更新が読む）</description>
         <language>ja</language>
         <item>
+            <title>1.5.0</title>
+            <pubDate>Tue, 15 Dec 2026 14:05:06 +0000</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/amam335345/darugoro-site/releases/download/v1.5.0/DaruGoro-1.5.0.dmg" length="6129864" type="application/x-apple-diskimage" sparkle:edSignature="7xlj8uYRaj5AZL8A009aAJaT8okEi7JZzXsBawHIuP3P/dHQfUCBnbbOOc4+Y2P8VXlJAj7dCrTI/jwrWNyAAg=="/>
+            <description xml:lang="ja"><![CDATA[
+        <ul>
+        <li>PS4 のコントローラー（DUALSHOCK 4）で使えるようになりました。USB でも Bluetooth でもつなげます。ライトバーの色と振動も DualSense と同じように動きます</li>
+        <li>PS4 のコントローラーをつないでいるときは、メインウインドウ・操作ヘルプ・使い方の絵が PS4 のコントローラーになり、ボタン名も CREATE ではなく SHARE と出ます。使い方の絵は、DualSense のものも線の絵になりました</li>
+        <li>接続ガイドに、PS4 のコントローラーをつなぐ手順を足しました</li>
+        <li>コントローラーを2台つないだときは、最後につないだ方を使います。上の帯から、使う方を選び直せます</li>
+        </ul>
+            ]]></description>
+            <description xml:lang="en"><![CDATA[
+        <ul>
+        <li>DaruGoro now works with the PS4 controller (DUALSHOCK 4), over USB or Bluetooth. The light bar color and rumble work just as they do with DualSense</li>
+        <li>With a PS4 controller connected, the main window, Controls Help and the getting-started pictures show the PS4 controller, and buttons are labeled SHARE instead of CREATE. The getting-started pictures for DualSense are now line drawings too</li>
+        <li>The connection guide now explains how to connect a PS4 controller</li>
+        <li>With two controllers connected, DaruGoro uses the one connected last. You can switch to the other one from the bar at the top</li>
+        </ul>
+            ]]></description>
+        </item>
+        <item>
             <title>1.4.0</title>
             <pubDate>Thu, 10 Dec 2026 06:22:53 +0000</pubDate>
             <sparkle:version>7</sparkle:version>

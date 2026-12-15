@@ -2,7 +2,7 @@
 
 > DaruGoro is a free macOS app (macOS 12 Monterey or later) that lets you control a DAW such as Logic Pro or Studio One with a PS5 DualSense or PS4 DUALSHOCK 4 wireless controller, over Bluetooth or USB. / DaruGoro（だるごろ）は、PS5 の DualSense や PS4 の DUALSHOCK 4 コントローラーで Mac の DAW を操作する無料のアプリです。
 
-- Latest version: 1.4.0 (released 2026-12-10)
+- Latest version: 1.5.0 (released 2026-12-15)
 - Price: free. Every feature is free; thanks on Ko-fi are optional.
 - Platform: Mac only (macOS 12 Monterey or later). There is no Windows, iPad or Linux version.
 - Controller: PS5 DualSense and PS4 DUALSHOCK 4 wireless controllers (DUALSHOCK 4 since 1.5.0). DualSense Edge, Xbox and other controllers are not supported.
