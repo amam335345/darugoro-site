@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <sub>ソファでゴロゴロしながら、PS5コントローラーでDAWを操作するMacアプリ。</sub><br>
-  <sub>Control your DAW from the sofa — with a PS5 DualSense controller.</sub>
+  <sub>ソファでゴロゴロしながら、PS5・PS4のコントローラーでDAWを操作するMacアプリ。</sub><br>
+  <sub>Control your DAW from the sofa — with a PS5 or PS4 controller.</sub>
 </p>
 
 <p align="center">
@@ -35,9 +35,9 @@
 
 ## DaruGoro とは
 
-DaruGoro（だるごろ）は、デスクに向き合いすぎず、だるっとゴロゴロくつろぎながら、DualSense(PS5)コントローラでDAW操作を行うことをコンセプトとしたmacOSアプリです。
+DaruGoro（だるごろ）は、デスクに向き合いすぎず、だるっとゴロゴロくつろぎながら、DualSense(PS5)やDUALSHOCK 4(PS4)のコントローラでDAW操作を行うことをコンセプトとしたmacOSアプリです。
 
-DaruGoroではボタン割り当てができ、DualSenseコントローラをUSB-CまたはBluetoothで接続後、マウスやキーボード代わりとしてお使いいただけます。
+DaruGoroではボタン割り当てができ、コントローラをUSBまたはBluetoothで接続後、マウスやキーボード代わりとしてお使いいただけます。
 
 ### こんな方におすすめ
 - 楽器を構えたまま、デスクに戻らず録音したい方
@@ -60,7 +60,7 @@ DaruGoroではボタン割り当てができ、DualSenseコントローラをUSB
   <img src="images/feature-sticks.jpg" alt="メインウインドウ。左右のスティックの札とスティックを枠で囲み、役割を選ぶ欄を重ねている。">
 </p>
 
-- **タッチパッドでマウス操作** — DualSenseのタッチパッドで、マウス移動・タップクリック・ドラッグ・Forceクリック・ピンチができます。軽く叩くとクリックする設定は、初めから入になっています。ピンチは、Logic Pro 向けの縦横の拡大／縮小と、Mac のトラックパッドと同じ拡大／縮小から選べます。
+- **タッチパッドでマウス操作** — コントローラーのタッチパッドで、マウス移動・タップクリック・ドラッグ・Forceクリック・ピンチができます。軽く叩くとクリックする設定は、初めから入になっています。ピンチは、Logic Pro 向けの縦横の拡大／縮小と、Mac のトラックパッドと同じ拡大／縮小から選べます。
 
 <p align="center">
   <img src="images/feature-touchpad.jpg" alt="操作ヘルプ。タッチパッドの操作の一覧を枠で囲んでいる。">
@@ -78,7 +78,7 @@ DaruGoroではボタン割り当てができ、DualSenseコントローラをUSB
   <img src="images/feature-layer.gif" alt="メインウインドウ。「通常」と「レイヤー切り替えのボタンを押している間」を切り替えると、レイヤー切り替えのボタンの札とボタンの割り当てが入れ替わる。">
 </p>
 
-- **操作ヘルプ** — ヘルプボタン(デフォルト:CREATE)で全ての割り当てをコントローラーの絵の周りに表示します。
+- **操作ヘルプ** — ヘルプボタン(デフォルト:CREATE。PS4 のコントローラーでは SHARE)で全ての割り当てをコントローラーの絵の周りに表示します。
 
 <p align="center">
   <img src="images/feature-help.jpg" alt="操作ヘルプ。CREATE の札を枠で囲んでいる。">
@@ -111,7 +111,7 @@ DaruGoro は無料です。Developer ID で署名し、Apple の公証を受け�
 ### 動作環境
 
 - macOS 12 Monterey 以降
-- PS5 DualSense ワイヤレスコントローラー（Bluetooth または USB）
+- PS5 DualSense または PS4 DUALSHOCK 4 のワイヤレスコントローラー（Bluetooth または USB）
 - Logic Pro または Studio One（その他のアプリは「デフォルト」のプリセットで動きます）
 
 ### お礼について
@@ -122,7 +122,7 @@ DaruGoroは無料です。もし役に立ったら、[Ko-fi](https://ko-fi.com/a
 
 ### 商標について
 
-DualSense、PlayStation および PS5 は Sony Interactive Entertainment Inc. の、Logic Pro は Apple Inc. の、Studio One は PreSonus Audio Electronics, Inc. の商標または登録商標です。DaruGoro はこれらの企業と提携しておらず、承認も受けていません。
+DualSense、DUALSHOCK、PlayStation、PS5 および PS4 は Sony Interactive Entertainment Inc. の、Logic Pro は Apple Inc. の、Studio One は PreSonus Audio Electronics, Inc. の商標または登録商標です。DaruGoro はこれらの企業と提携しておらず、承認も受けていません。
 
 ---
 
@@ -130,9 +130,9 @@ DualSense、PlayStation および PS5 は Sony Interactive Entertainment Inc. �
 
 ## What is DaruGoro?
 
-DaruGoro is a macOS app built around one idea: without staying glued to your desk, lounge around lazily while you run your DAW with a DualSense (PS5) controller.
+DaruGoro is a macOS app built around one idea: without staying glued to your desk, lounge around lazily while you run your DAW with a DualSense (PS5) or DUALSHOCK 4 (PS4) controller.
 
-You can assign actions to the buttons. Connect a DualSense controller over USB-C or Bluetooth, and use it in place of your mouse and keyboard.
+You can assign actions to the buttons. Connect the controller over USB or Bluetooth, and use it in place of your mouse and keyboard.
 
 ### Who it's for
 - Anyone who wants to record with an instrument in hand, without going back to the desk
@@ -155,7 +155,7 @@ You can assign actions to the buttons. Connect a DualSense controller over USB-C
   <img src="images/feature-sticks.jpg" alt="Main window with both stick labels and sticks outlined, and the role menu shown.">
 </p>
 
-- **Touchpad mouse** — Move the mouse, tap to click, drag, Force Click and pinch with the DualSense touchpad. Tap to click is on from the start. For pinch, choose zooming both ways for Logic Pro, or zooming just like a Mac trackpad.
+- **Touchpad mouse** — Move the mouse, tap to click, drag, Force Click and pinch with the controller's touchpad. Tap to click is on from the start. For pinch, choose zooming both ways for Logic Pro, or zooming just like a Mac trackpad.
 
 <p align="center">
   <img src="images/feature-touchpad.jpg" alt="On-screen help with the touchpad gesture list outlined.">
@@ -173,7 +173,7 @@ You can assign actions to the buttons. Connect a DualSense controller over USB-C
   <img src="images/feature-layer.gif" alt="Main window switching between the normal page and the “while the layer button is held” page; the layer button’s label and the assignments change.">
 </p>
 
-- **On-screen help** — Press the help button (default: CREATE) to see every assignment drawn around the controller.
+- **On-screen help** — Press the help button (default: CREATE; SHARE on a PS4 controller) to see every assignment drawn around the controller.
 
 <p align="center">
   <img src="images/feature-help.jpg" alt="On-screen help with the CREATE label outlined.">
@@ -206,7 +206,7 @@ DaruGoro is free. The app is signed with a Developer ID and notarized by Apple.
 ### Requirements
 
 - macOS 12 Monterey or later
-- A PS5 DualSense wireless controller (Bluetooth or USB)
+- A PS5 DualSense or PS4 DUALSHOCK 4 wireless controller (Bluetooth or USB)
 - Logic Pro or Studio One (other apps work with the “Default” preset)
 
 ### Support DaruGoro
@@ -217,4 +217,4 @@ Every feature works even if you don't. There are no replies or rewards.
 
 ### Trademarks
 
-DualSense, PlayStation and PS5 are trademarks or registered trademarks of Sony Interactive Entertainment Inc., Logic Pro is a trademark or registered trademark of Apple Inc., and Studio One is a trademark or registered trademark of PreSonus Audio Electronics, Inc. DaruGoro is not affiliated with, nor endorsed by, these companies.
+DualSense, DUALSHOCK, PlayStation, PS5 and PS4 are trademarks or registered trademarks of Sony Interactive Entertainment Inc., Logic Pro is a trademark or registered trademark of Apple Inc., and Studio One is a trademark or registered trademark of PreSonus Audio Electronics, Inc. DaruGoro is not affiliated with, nor endorsed by, these companies.

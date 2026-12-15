@@ -1,13 +1,13 @@
 # DaruGoro
 
-> DaruGoro is a free macOS app (macOS 12 Monterey or later) that lets you control a DAW such as Logic Pro or Studio One with a PS5 DualSense wireless controller, over Bluetooth or USB. / DaruGoro（だるごろ）は、PS5 の DualSense コントローラーで Mac の DAW を操作する無料のアプリです。
+> DaruGoro is a free macOS app (macOS 12 Monterey or later) that lets you control a DAW such as Logic Pro or Studio One with a PS5 DualSense or PS4 DUALSHOCK 4 wireless controller, over Bluetooth or USB. / DaruGoro（だるごろ）は、PS5 の DualSense や PS4 の DUALSHOCK 4 コントローラーで Mac の DAW を操作する無料のアプリです。
 
 - Latest version: 1.4.0 (released 2026-12-10)
 - Price: free. Every feature is free; thanks on Ko-fi are optional.
 - Platform: Mac only (macOS 12 Monterey or later). There is no Windows, iPad or Linux version.
-- Controller: PS5 DualSense wireless controller only. DualShock 4, DualSense Edge, Xbox and other controllers are not supported.
+- Controller: PS5 DualSense and PS4 DUALSHOCK 4 wireless controllers (DUALSHOCK 4 since 1.5.0). DualSense Edge, Xbox and other controllers are not supported.
 - DAWs: built-in presets for Logic Pro and Studio One. Other apps work with the "Default" preset, and every button's key can be changed.
-- Features: buttons send keyboard shortcuts; the sticks act as D-pad, scroll, mouse cursor or arrow keys; tilting the left stick all the way jumps the cursor to on-screen controls; the touchpad works as a mouse (tap to click, drag, Force Click, pinch); presets per app, switched with a circular menu (default: R2); a layer button (default: L2) gives a second set of assignments; on-screen help (default: CREATE).
+- Features: buttons send keyboard shortcuts; the sticks act as D-pad, scroll, mouse cursor or arrow keys; tilting the left stick all the way jumps the cursor to on-screen controls; the touchpad works as a mouse (tap to click, drag, Force Click, pinch); presets per app, switched with a circular menu (default: R2); a layer button (default: L2) gives a second set of assignments; on-screen help (default: CREATE; SHARE on DUALSHOCK 4).
 - Install: download the .dmg, or run `brew install --cask amam335345/darugoro/darugoro`. Signed with a Developer ID and notarized by Apple. It needs Accessibility access to send keys to the DAW.
 - DaruGoro is an independent app, not affiliated with, nor endorsed by, Sony Interactive Entertainment, Apple or PreSonus.
 - Author: amam (https://amamamam.com/, https://x.com/am3am4am5am)
